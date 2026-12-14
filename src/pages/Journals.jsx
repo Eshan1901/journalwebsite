@@ -600,35 +600,29 @@ const Journals = () => {
               </p>
             </div>
 
-            <div style={{
-              display: 'grid',
-              gridTemplateColumns: 'repeat(auto-fit, minmax(240px, 1fr))',
-              gap: '18px',
-              marginTop: '30px',
-              padding: '22px',
-              background: 'white',
-              borderRadius: '10px',
-              border: '1px solid #bee5eb'
-            }}>
-              <div>
-                <h4 style={{ color: '#1a3d6b', marginBottom: '10px' }}>Publication Details</h4>
-                <p style={{ margin: '5px 0' }}><strong>Frequency:</strong> Yearly</p>
-                <p style={{ margin: '5px 0' }}><strong>Language:</strong> English</p>
-                <p style={{ margin: '5px 0' }}><strong>Starting year:</strong> 2024</p>
-                <p style={{ margin: '5px 0' }}><strong>Format:</strong> Online</p>
+            <div className="journal-publication-details">
+              <div className="journal-publication-heading">
+                <span className="publisher-card-eyebrow">JOURNAL PROFILE</span>
+                <h4>Publication Details</h4>
               </div>
-              <div>
-                <h4 style={{ color: '#1a3d6b', marginBottom: '10px' }}>Publisher Address</h4>
-                <p style={{ margin: '5px 0' }}><strong>Dr. Rajendran Thavasimuthu</strong></p>
-                <p style={{ margin: '5px 0' }}>Gnosis Press Publisher</p>
-                <p style={{ margin: '5px 0' }}>
-                  E-mail: <a href="mailto:rajendran.thavasimuthusamy@ieee.org" style={{ color: '#2c4a80' }}>rajendran.thavasimuthusamy@ieee.org</a>
-                </p>
-                <p style={{ margin: '5px 0' }}>
-                  Mobile: <a href="tel:9952574861" style={{ color: '#2c4a80' }}>9952574861</a>
-                </p>
-                <p style={{ margin: '5px 0' }}>188 Shanmuga Nagar, Sanganoor Road,<br />Coimbatore - 641027, Tamil Nadu, India.</p>
-              </div>
+              <dl className="publication-details-grid">
+                <div>
+                  <dt>Frequency</dt>
+                  <dd>Yearly</dd>
+                </div>
+                <div>
+                  <dt>Language</dt>
+                  <dd>English</dd>
+                </div>
+                <div>
+                  <dt>Starting Year</dt>
+                  <dd>2024</dd>
+                </div>
+                <div>
+                  <dt>Format</dt>
+                  <dd>Online</dd>
+                </div>
+              </dl>
             </div>
           </div>
 
@@ -3726,7 +3720,7 @@ const Journals = () => {
     },
     {
       id: 'contact-information',
-      title: 'Contact Information',
+      title: 'Contact Us',
       content: (
         <div>
           <div style={{ 
@@ -3738,7 +3732,7 @@ const Journals = () => {
             marginBottom: '30px'
           }}>
             <h3 style={{ color: 'white', marginBottom: '15px', fontSize: '2rem' }}>
-              Contact Information
+              Contact Us
             </h3>
             <p style={{ fontSize: '1.1rem', lineHeight: '1.6', margin: '0' }}>
               Get in touch with our editorial team
@@ -3810,33 +3804,36 @@ const Journals = () => {
               </div>
             </div>
 
-            <div style={{ 
-              marginTop: '30px', 
-              padding: '30px', 
-              background: 'linear-gradient(135deg, #e8f4fd 0%, #f0f8ff 100%)', 
-              borderRadius: '8px',
-              textAlign: 'center',
-              border: '1px solid #bee5eb'
-            }}>
-              <img 
-                src="/logo.png" 
-                alt="Gnosis Press Logo" 
-                style={{ 
-                  width: '80px', 
-                  height: '80px', 
-                  marginBottom: '15px',
-                  filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.1))'
-                }} 
-              />
-              <h4 style={{ color: '#1a3d6b', fontSize: '1.4rem', marginBottom: '10px', fontWeight: 'bold' }}>Publisher</h4>
-              <p style={{ fontSize: '1.05rem', color: '#2c4a80', margin: '0', lineHeight: '1.6' }}>
-                <strong style={{ fontSize: '1.2rem' }}>Dr. Rajendran Thavasimuthu</strong><br/>
-                Gnosis Press Publisher<br/>
-                <a href="mailto:rajendran.thavasimuthusamy@ieee.org" style={{ color: '#2c4a80' }}>rajendran.thavasimuthusamy@ieee.org</a><br/>
-                <a href="tel:9952574861" style={{ color: '#2c4a80' }}>9952574861</a><br/>
-                188 Shanmuga Nagar, Sanganoor Road,<br/>
-                Coimbatore - 641027, Tamil Nadu, India.
-              </p>
+            <div className="journal-publisher-card">
+              <div className="journal-publisher-heading">
+                <img src="/logo.png" alt="Gnosis Press Logo" />
+                <div>
+                  <span className="publisher-card-eyebrow">JOURNAL PUBLISHER</span>
+                  <h4>Gnosis Press</h4>
+                  <p>Dr. Rajendran Thavasimuthu</p>
+                </div>
+              </div>
+              <div className="publisher-address-content">
+                <div className="publisher-address-item">
+                  <h5>Postal Address</h5>
+                  <p>
+                    188 Shanmuga Nagar, Sanganoor Road,<br />
+                    Coimbatore - 641027,<br />
+                    Tamil Nadu, India.
+                  </p>
+                </div>
+                <div className="publisher-address-item">
+                  <h5>Contact Details</h5>
+                  <a className="publisher-contact-link" href="mailto:rajendran.thavasimuthusamy@ieee.org">
+                    <i className="fas fa-envelope" aria-hidden="true"></i>
+                    rajendran.thavasimuthusamy@ieee.org
+                  </a>
+                  <a className="publisher-contact-link" href="tel:9952574861">
+                    <i className="fas fa-phone" aria-hidden="true"></i>
+                    9952574861
+                  </a>
+                </div>
+              </div>
             </div>
           </div>
         </div>

@@ -109,6 +109,40 @@ const Home = () => {
             Guided by the belief that <strong style={{ color: '#3b82f6' }}>knowledge should empower progress</strong>, GNOSIS PRESS aspires to become a trusted global platform for high-quality intellectual contributions, enabling authors and institutions to amplify their scholarly voice, advance innovation, and contribute meaningfully to the evolving landscape of education, research, and societal development.
           </p>
 
+          <div className="publisher-address-card">
+            <div className="publisher-address-heading">
+              <span className="publisher-address-icon" aria-hidden="true">
+                <i className="fas fa-building"></i>
+              </span>
+              <div>
+                <span className="publisher-card-eyebrow">GNOSIS PRESS</span>
+                <h3>Publisher Address</h3>
+              </div>
+            </div>
+            <div className="publisher-address-content">
+              <div className="publisher-address-item">
+                <h4>Postal Address</h4>
+                <p>
+                  <strong>Dr. Rajendran Thavasimuthu</strong><br />
+                  Gnosis Press Publisher<br />
+                  188 Shanmuga Nagar, Sanganoor Road,<br />
+                  Coimbatore - 641027, Tamil Nadu, India.
+                </p>
+              </div>
+              <div className="publisher-address-item">
+                <h4>Contact Details</h4>
+                <a className="publisher-contact-link" href="mailto:rajendran.thavasimuthusamy@ieee.org">
+                  <i className="fas fa-envelope" aria-hidden="true"></i>
+                  rajendran.thavasimuthusamy@ieee.org
+                </a>
+                <a className="publisher-contact-link" href="tel:9952574861">
+                  <i className="fas fa-phone" aria-hidden="true"></i>
+                  9952574861
+                </a>
+              </div>
+            </div>
+          </div>
+
           {/* Key Features Grid */}
           <div style={{ 
             display: 'grid', 

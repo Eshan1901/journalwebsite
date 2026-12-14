@@ -21,7 +21,7 @@ const Sidebar = ({ isOpen, onClose }) => {
           { id: 'archives', title: 'Archives', icon: '📦' },
           { id: 'current-issue', title: 'Current Issue', icon: '📰' },
           { id: 'articles-in-press', title: 'Articles in Press', icon: '⏳' },
-          { id: 'contact-information', title: 'Contact Information', icon: '📧' }
+          { id: 'contact-information', title: 'Contact Us', icon: '📧' }
         ]
       case '/editors':
         return [
