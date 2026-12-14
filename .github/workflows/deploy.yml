@@ -28,6 +28,14 @@ jobs:
       - name: Build Project
         run: npm run build
 
+      # 🔍 Debug: can GitHub reach MilesWeb?
+      - name: Debug connectivity
+        run: |
+          echo "Runner IP: $(curl -s https://api.ipify.org)"
+          for p in 21 22; do
+            timeout 15 bash -c "</dev/tcp/103.108.220.238/$p" && echo "port $p OPEN" || echo "port $p BLOCKED"
+          done
+
       # 5️⃣ Deploy dist folder to MilesWeb via FTP
       - name: Deploy to MilesWeb
         uses: SamKirkland/FTP-Deploy-Action@v4.3.4
