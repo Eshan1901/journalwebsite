@@ -28,47 +28,13 @@ jobs:
       - name: Build Project
         run: npm run build
 
-      # 5️⃣ Deploy dist folder to MilesWeb via SFTP
+      # 5️⃣ Deploy dist folder to MilesWeb via FTP
       - name: Deploy to MilesWeb
-        env:
-          SSH_HOST: ${{ secrets.SSH_HOST }}
-          SSH_USER: ${{ secrets.SSH_USER }}
-          SSH_KEY: ${{ secrets.SSH_KEY }}
-          SSH_PORT: ${{ secrets.SSH_PORT }}
-          SSH_SERVER_HOST_KEY: ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC7rE81AMTxFJZSSoJOxu0qCrrTBrLvW5oYslBUHdHE20IZ/OHsL13oZtpy8qyTgr6KEQCTWC/iKYXcVgxj593984ZXgmvszy4kZNDjHTCaVET2FNSeQ8qfZBV30d8FuhFJ65jIAnagX9+ZPT2KOSSn5WneIgXH/FKBTvDE95lz/eET/tJ21dgiTt0FF1AXjA7xMKzocUdakXNW5TPIabXa67Y/5nfhfuQLNamYnaes903MWLjkjRdPK6H0tM2TozWPt2TiTVI/FWbPrTbgmUZvkER3Kfx7iPeL1HdfXlGgQu8/+xTltpypxMUJhQBQZKF7jaYJ4DVefnMEgai7AZLBFew3MtfYWav4Oh8dLqbtUcVWYH3TijaWZVFf6SGxmJvOOkxBA7TTWDVBWfVXJ1ZgzYtmNzgeqtPIsBwgFzX9ZF9R3tje7ROvJc1MTDCvSsx27+qZnPHXdI7clb4LTdKO8T0Toi4aw0qNz3dhmhJKu8ALlpfkMCyC3JXNAMGjh3rUZJdaAwy8eaov16TnRU1jcpUQ5WM6sHSe3LaU1rGNQnv3jnjtncmiuUSwEDsY5QjVCP5qh6j1VEyuInsoqZykyo7A1b5XDh3IxGhEAoPWfSUc01JVcW9fG3l7Mtq8H9RpczlsjF5x3J+ZTOzqBd5I19fiekdqMyy2xHRwnGdvsw==
-          SSH_REMOTE_DIR: public_html
-        run: |
-          set -euo pipefail
-
-          if [[ -z "$SSH_HOST" || -z "$SSH_USER" || -z "$SSH_KEY" ]]; then
-            echo "::error::Set SSH_HOST, SSH_USER, and SSH_KEY in repository Actions secrets."
-            exit 1
-          fi
-
-          install -d -m 700 "$HOME/.ssh"
-          printf '%s\n' "$SSH_KEY" > "$HOME/.ssh/deploy_key"
-          chmod 600 "$HOME/.ssh/deploy_key"
-
-          SSH_PORT="${SSH_PORT:-7822}"
-          KNOWN_HOST="$SSH_HOST"
-          if [[ "$SSH_PORT" != "22" ]]; then
-            KNOWN_HOST="[$SSH_HOST]:$SSH_PORT"
-          fi
-          printf '%s %s\n' "$KNOWN_HOST" "$SSH_SERVER_HOST_KEY" > "$HOME/.ssh/known_hosts"
-          chmod 600 "$HOME/.ssh/known_hosts"
-
-          {
-            printf 'cd %s\n' "$SSH_REMOTE_DIR"
-            printf 'lcd dist\n'
-            printf 'put -r *\n'
-            if [[ -f dist/.htaccess ]]; then
-              printf 'put .htaccess\n'
-            fi
-          } | sftp \
-            -b - \
-            -i "$HOME/.ssh/deploy_key" \
-            -P "$SSH_PORT" \
-            -o BatchMode=yes \
-            -o StrictHostKeyChecking=yes \
-            -o "UserKnownHostsFile=$HOME/.ssh/known_hosts" \
-            "$SSH_USER@$SSH_HOST"
+        uses: SamKirkland/FTP-Deploy-Action@v4.3.4
+        with:
+          server: ${{ secrets.SSH_HOST }}
+          username: ${{ secrets.SSH_USER }}
+          password: ${{ secrets.SSH_KEY }}
+          local-dir: dist/
+          server-dir: ./
+          dangerous-clean-slate: true

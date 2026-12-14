@@ -599,31 +599,6 @@ const Journals = () => {
                 The Journal of Computational Intelligence and Decision Science aims to serve as a platform for academic excellence and practical innovation, bringing together researchers, industry experts, and policymakers to shape the future of intelligent decision-making.
               </p>
             </div>
-
-            <div className="journal-publication-details">
-              <div className="journal-publication-heading">
-                <span className="publisher-card-eyebrow">JOURNAL PROFILE</span>
-                <h4>Publication Details</h4>
-              </div>
-              <dl className="publication-details-grid">
-                <div>
-                  <dt>Frequency</dt>
-                  <dd>Yearly</dd>
-                </div>
-                <div>
-                  <dt>Language</dt>
-                  <dd>English</dd>
-                </div>
-                <div>
-                  <dt>Starting Year</dt>
-                  <dd>2024</dd>
-                </div>
-                <div>
-                  <dt>Format</dt>
-                  <dd>Online</dd>
-                </div>
-              </dl>
-            </div>
           </div>
 
           {/* Key Highlights */}
@@ -676,7 +651,7 @@ const Journals = () => {
     },
     {
       id: 'vision',
-      title: 'Vision and Mission',
+      title: 'Journal Overview (Vision, Mission & Aim)',
       content: (
         <div>
           {/* Vision Card */}
@@ -722,7 +697,7 @@ const Journals = () => {
                 textAlign: 'justify', textJustify: 'inter-word',
                 fontWeight: '400'
               }}>
-                To be a globally recognized journal advancing the theoretical foundations and practical impact of computational intelligence and decision science, enabling responsible intelligent solutions to complex challenges across science, engineering, business, and society.
+                To provide a globally recognized platform for advancing high-quality research and innovation in computational intelligence and data science, fostering knowledge that drives technology for the betterment of society.
               </p>
             </div>
           </div>
@@ -770,96 +745,58 @@ const Journals = () => {
                 paddingLeft: '25px',
                 fontWeight: '400'
               }}>
-                <li style={{ marginBottom: '12px' }}>To publish rigorous, original, and reproducible research connecting computational intelligence with complex decision-making.</li>
-                <li style={{ marginBottom: '12px' }}>To foster interdisciplinary exchange among researchers, practitioners, and policymakers through peer-reviewed scholarship.</li>
-                <li>To disseminate impactful findings openly and support responsible, practical applications of intelligent methods.</li>
+                <li style={{ marginBottom: '12px' }}>To promote ethical, high-quality, and original research in computational intelligence and data science.</li>
+                <li style={{ marginBottom: '12px' }}>To enable interdisciplinary collaboration across academia, industry, and society.</li>
+                <li>To support open access knowledge dissemination for global inclusivity.</li>
               </ul>
             </div>
           </div>
-        </div>
-      )
-    },
-    {
-      id: 'aims-scope',
-      title: 'Aims and Scope',
-      content: (
-        <div style={{ display: 'grid', gap: '22px' }}>
-          <div style={{ background: 'linear-gradient(135deg, #e8f4fd 0%, #f0f8ff 100%)', padding: '30px', borderRadius: '12px', border: '1px solid #bee5eb' }}>
-            <h3 style={{ color: '#1a3d6b', fontSize: '1.8rem', marginBottom: '15px' }}>Aims and Scope</h3>
-            <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: '#2c4a80', marginBottom: '15px', textAlign: 'justify', textJustify: 'inter-word' }}>
-              The Journal of Computational Intelligence and Decision Science (JCIDS) is an international, peer-reviewed, open-access academic journal dedicated to advancing theoretical foundations, algorithmic innovations, and practical applications at the intersection of computational intelligence and complex decision-making. The journal provides an interdisciplinary forum for researchers, practitioners, and policymakers to disseminate original, high-impact findings that address uncertainty, optimization, and intelligent automation across science, engineering, business, and society.
-            </p>
-            <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: '#2c4a80', margin: 0, textAlign: 'justify', textJustify: 'inter-word' }}>
-              JCIDS welcomes original research articles, comprehensive review papers, methodological studies, and real-world case analyses that bridge intelligent computing paradigms with structured decision frameworks.
-            </p>
-          </div>
 
-          <div style={{ background: 'white', padding: '28px', borderRadius: '12px', border: '1px solid #e2e8f0', boxShadow: '0 4px 15px rgba(0,0,0,0.05)' }}>
-            <h3 style={{ color: '#1a3d6b', fontSize: '1.6rem', marginBottom: '20px' }}>Core Areas of Coverage</h3>
-            <div style={{ display: 'grid', gap: '22px' }}>
-              {[
-                {
-                  title: '1. Computational Intelligence & Soft Computing',
-                  topics: [
-                    'Artificial neural networks, deep learning architectures, and neuro-symbolic systems',
-                    'Evolutionary computation, genetic algorithms, and swarm intelligence',
-                    'Fuzzy logic, rough sets, intuitionistic fuzzy systems, and granular computing',
-                    'Hybrid intelligent systems and nature-inspired metaheuristics',
-                    'Explainable AI (XAI), trustworthy AI, and uncertainty quantification'
-                  ]
-                },
-                {
-                  title: '2. Decision Science & Operations Research',
-                  topics: [
-                    'Multi-criteria decision-making (MCDM) and multi-attribute utility theory',
-                    'Decision support systems (DSS) and intelligent recommender frameworks',
-                    'Stochastic modeling, game theory, and risk/reliability analysis',
-                    'Combinatorial, multi-objective, and constrained optimization',
-                    'Group decision-making, consensus models, and behavioral decision analytics'
-                  ]
-                },
-                {
-                  title: '3. Data-Driven Intelligence & Predictive Analytics',
-                  topics: [
-                    'Machine learning, reinforcement learning, and statistical pattern recognition',
-                    'Big data analytics, stream processing, and knowledge discovery',
-                    'Predictive and prescriptive modeling for complex dynamic systems',
-                    'Natural language processing, computer vision, and multimodal fusion in decision contexts'
-                  ]
-                },
-                {
-                  title: '4. Interdisciplinary Applications',
-                  topics: [
-                    'Engineering & Industry: Smart manufacturing, Industry 4.0/5.0, supply chain resilience, and predictive maintenance',
-                    'Healthcare & Bioinformatics: Clinical decision support, medical diagnostics, and health informatics',
-                    'Energy & Sustainability: Smart grids, renewable energy forecasting, and environmental resource management',
-                    'Finance & Economics: Algorithmic trading, credit risk scoring, and financial portfolio optimization',
-                    'Smart Cities & Infrastructure: Intelligent transportation systems, cybersecurity, and IoT-enabled edge decision-making'
-                  ]
-                }
-              ].map((area) => (
-                <div key={area.title} style={{ padding: '20px', background: '#f8fafc', borderRadius: '10px' }}>
-                  <h4 style={{ color: '#2c4a80', fontSize: '1.15rem', marginBottom: '12px' }}>{area.title}</h4>
-                  <ul style={{ paddingLeft: '22px', color: '#475569', lineHeight: '1.8' }}>
-                    {area.topics.map((topic) => <li key={topic}>{topic}</li>)}
-                  </ul>
-                </div>
-              ))}
+          {/* Aim Card */}
+          <div style={{ 
+            background: '#ffffff', 
+            padding: '45px', 
+            borderRadius: '8px', 
+            border: '1px solid #d1d5db', 
+            boxShadow: '0 2px 8px rgba(0, 0, 0, 0.06)',
+            position: 'relative',
+            overflow: 'hidden'
+          }}>
+            <div style={{ 
+              position: 'absolute',
+              top: '0',
+              left: '0',
+              width: '4px',
+              height: '100%',
+              background: '#374151'
+            }}></div>
+            <div style={{ position: 'relative', zIndex: 1 }}>
+              <div style={{ marginBottom: '25px' }}>
+                <h4 style={{ 
+                  color: '#1f2937', 
+                  fontSize: '2.5rem', 
+                  fontWeight: '700',
+                  margin: '0 0 12px 0',
+                  letterSpacing: '-0.5px'
+                }}>Aim</h4>
+                <div style={{ 
+                  width: '80px', 
+                  height: '3px', 
+                  background: '#374151',
+                  borderRadius: '2px'
+                }}></div>
+              </div>
+              <p style={{ 
+                fontSize: '1.15rem', 
+                lineHeight: '1.9', 
+                color: '#4b5563', 
+                margin: '0',
+                textAlign: 'justify', textJustify: 'inter-word',
+                fontWeight: '400'
+              }}>
+                The journal aims to publish and disseminate original research, critical reviews, and innovative case studies in computational intelligence and data science, thereby bridging the gap between theory and practical applications.
+              </p>
             </div>
-          </div>
-
-          <div style={{ background: 'white', padding: '28px', borderRadius: '12px', border: '1px solid #e2e8f0', boxShadow: '0 4px 15px rgba(0,0,0,0.05)' }}>
-            <h3 style={{ color: '#1a3d6b', fontSize: '1.6rem', marginBottom: '15px' }}>Editorial Policy & Article Types</h3>
-            <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: '#475569', marginBottom: '15px', textAlign: 'justify', textJustify: 'inter-word' }}>
-              JCIDS prioritizes methodological rigor, reproducibility, and clear practical or theoretical significance. Submissions purely focused on routine applications without algorithmic novelty or decision-theoretic insight fall outside the journal's scope.
-            </p>
-            <p style={{ fontSize: '1.05rem', lineHeight: '1.8', color: '#475569', marginBottom: '8px' }}>Accepted manuscript formats include:</p>
-            <ul style={{ paddingLeft: '22px', color: '#475569', lineHeight: '1.8' }}>
-              <li>Original Research Articles</li>
-              <li>Systematic Literature Reviews and Surveys</li>
-              <li>Short Communications and Technical Notes</li>
-              <li>Applied Case Studies and Benchmark Evaluations</li>
-            </ul>
           </div>
         </div>
       )
@@ -3720,7 +3657,7 @@ const Journals = () => {
     },
     {
       id: 'contact-information',
-      title: 'Contact Us',
+      title: 'Contact Information',
       content: (
         <div>
           <div style={{ 
@@ -3732,7 +3669,7 @@ const Journals = () => {
             marginBottom: '30px'
           }}>
             <h3 style={{ color: 'white', marginBottom: '15px', fontSize: '2rem' }}>
-              Contact Us
+              Contact Information
             </h3>
             <p style={{ fontSize: '1.1rem', lineHeight: '1.6', margin: '0' }}>
               Get in touch with our editorial team
@@ -3804,36 +3741,30 @@ const Journals = () => {
               </div>
             </div>
 
-            <div className="journal-publisher-card">
-              <div className="journal-publisher-heading">
-                <img src="/logo.png" alt="Gnosis Press Logo" />
-                <div>
-                  <span className="publisher-card-eyebrow">JOURNAL PUBLISHER</span>
-                  <h4>Gnosis Press</h4>
-                  <p>Dr. Rajendran Thavasimuthu</p>
-                </div>
-              </div>
-              <div className="publisher-address-content">
-                <div className="publisher-address-item">
-                  <h5>Postal Address</h5>
-                  <p>
-                    188 Shanmuga Nagar, Sanganoor Road,<br />
-                    Coimbatore - 641027,<br />
-                    Tamil Nadu, India.
-                  </p>
-                </div>
-                <div className="publisher-address-item">
-                  <h5>Contact Details</h5>
-                  <a className="publisher-contact-link" href="mailto:rajendran.thavasimuthusamy@ieee.org">
-                    <i className="fas fa-envelope" aria-hidden="true"></i>
-                    rajendran.thavasimuthusamy@ieee.org
-                  </a>
-                  <a className="publisher-contact-link" href="tel:9952574861">
-                    <i className="fas fa-phone" aria-hidden="true"></i>
-                    9952574861
-                  </a>
-                </div>
-              </div>
+            <div style={{ 
+              marginTop: '30px', 
+              padding: '30px', 
+              background: 'linear-gradient(135deg, #e8f4fd 0%, #f0f8ff 100%)', 
+              borderRadius: '8px',
+              textAlign: 'center',
+              border: '1px solid #bee5eb'
+            }}>
+              <img 
+                src="/logo.png" 
+                alt="Gnosis Press Logo" 
+                style={{ 
+                  width: '80px', 
+                  height: '80px', 
+                  marginBottom: '15px',
+                  filter: 'drop-shadow(0 2px 4px rgba(0,0,0,0.1))'
+                }} 
+              />
+              <h4 style={{ color: '#1a3d6b', fontSize: '1.4rem', marginBottom: '10px', fontWeight: 'bold' }}>Publisher</h4>
+              <p style={{ fontSize: '1.05rem', color: '#2c4a80', margin: '0', lineHeight: '1.6' }}>
+                <strong style={{ fontSize: '1.2rem' }}>Gnosis Press</strong><br/>
+                Global Publishing Network<br/>
+                Open Access Academic Publisher
+              </p>
             </div>
           </div>
         </div>
