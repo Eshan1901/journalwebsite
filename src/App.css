@@ -1474,7 +1474,6 @@
 
 /* Dark mode support removed to prevent conflicts */
 
-.publisher-address-card,
 .journal-publication-details,
 .journal-publisher-card,
 .scope-areas-section,
@@ -1485,18 +1484,6 @@
   box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
 }
 
-.publisher-address-card {
-  position: relative;
-  display: grid;
-  grid-template-columns: minmax(190px, 0.7fr) minmax(0, 1.5fr);
-  gap: 30px;
-  align-items: start;
-  margin-bottom: 35px;
-  padding: 28px;
-  overflow: hidden;
-}
-
-.publisher-address-card::before,
 .journal-publication-details::before,
 .journal-publisher-card::before {
   position: absolute;
@@ -1508,24 +1495,6 @@
   content: '';
 }
 
-.publisher-address-heading {
-  display: flex;
-  align-items: center;
-  gap: 15px;
-}
-
-.publisher-address-icon {
-  display: grid;
-  width: 48px;
-  height: 48px;
-  flex: 0 0 48px;
-  place-items: center;
-  border-radius: 12px;
-  background: #eff6ff;
-  color: #1d4ed8;
-  font-size: 1.2rem;
-}
-
 .publisher-card-eyebrow {
   display: block;
   margin-bottom: 5px;
@@ -1535,7 +1504,6 @@
   letter-spacing: 0.1em;
 }
 
-.publisher-address-heading h3,
 .journal-publication-heading h4 {
   margin: 0;
   color: #172554;
@@ -1771,13 +1739,38 @@
   font-size: 0.98rem;
 }
 
-@media (max-width: 768px) {
-  .publisher-address-card {
-    grid-template-columns: 1fr;
-    gap: 22px;
-    padding: 22px;
-  }
+.footer-publisher-details {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(148, 163, 184, 0.22);
+}
 
+.footer-publisher-details h6 {
+  margin: 0 0 9px;
+  color: #f1f5f9;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.footer-publisher-details address {
+  font-style: normal;
+}
+
+.footer-publisher-details p {
+  align-items: flex-start;
+  font-size: 0.82rem;
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+
+.footer-publisher-details p > i {
+  margin-top: 3px;
+  flex: 0 0 16px;
+}
+
+@media (max-width: 768px) {
   .publication-details-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

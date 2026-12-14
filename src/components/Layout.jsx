@@ -217,6 +217,27 @@ const Layout = ({ children }) => {
               <div className="contact-info">
                 <p><i className="fas fa-envelope"></i> <a href="mailto:info@gnosispress.org">info@gnosispress.org</a></p>
                 <p><i className="fas fa-paper-plane"></i> <a href="mailto:submission.jcids@gnosispress.org">submission.jcids@gnosispress.org</a></p>
+                <div className="footer-publisher-details">
+                  <h6>Publisher</h6>
+                  <address>
+                    <p>
+                      <i className="fas fa-user-tie" aria-hidden="true"></i>
+                      <span><strong>Dr. Rajendran Thavasimuthu</strong><br />Gnosis Press Publisher</span>
+                    </p>
+                    <p>
+                      <i className="fas fa-map-marker-alt" aria-hidden="true"></i>
+                      <span>188 Shanmuga Nagar, Sanganoor Road,<br />Coimbatore - 641027, Tamil Nadu, India.</span>
+                    </p>
+                    <p>
+                      <i className="fas fa-envelope" aria-hidden="true"></i>
+                      <a href="mailto:rajendran.thavasimuthusamy@ieee.org">rajendran.thavasimuthusamy@ieee.org</a>
+                    </p>
+                    <p>
+                      <i className="fas fa-phone" aria-hidden="true"></i>
+                      <a href="tel:9952574861">9952574861</a>
+                    </p>
+                  </address>
+                </div>
               </div>
             </div>
           </div>
