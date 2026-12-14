@@ -49,7 +49,7 @@ jobs:
           printf '%s\n' "$SSH_KEY" > "$HOME/.ssh/deploy_key"
           chmod 600 "$HOME/.ssh/deploy_key"
 
-          SSH_PORT="${SSH_PORT:-22}"
+          SSH_PORT="${SSH_PORT:-7822}"
           KNOWN_HOST="$SSH_HOST"
           if [[ "$SSH_PORT" != "22" ]]; then
             KNOWN_HOST="[$SSH_HOST]:$SSH_PORT"

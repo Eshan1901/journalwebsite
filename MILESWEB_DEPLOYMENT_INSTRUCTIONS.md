@@ -162,7 +162,7 @@ Add these values under **GitHub repository → Settings → Secrets and variable
 - `SSH_HOST`: MilesWeb SSH hostname or IP address (without `ssh://`).
 - `SSH_USER`: SSH/SFTP account username.
 - `SSH_KEY`: The matching private SSH key, including its begin/end lines.
-- `SSH_PORT` (optional): SSH port; defaults to `22`.
+- `SSH_PORT` (optional): SSH port; defaults to `7822` per the [MilesWeb cPanel SSH guide](https://www.milesweb.com/hosting-faqs/how-to-configure-ssh-using-cpanel/).
 
 The workflow pins the MilesWeb SSH server's public host key in `SSH_SERVER_HOST_KEY`; verify the key fingerprint with MilesWeb before relying on it, and update that value if MilesWeb rotates the host key. Do not disable host-key checking or commit private keys to the repository. If the SFTP account starts inside the website root rather than its parent directory, change `SSH_REMOTE_DIR` in the workflow from `public_html` to `.`.
 
