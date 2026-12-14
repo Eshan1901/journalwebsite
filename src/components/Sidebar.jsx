@@ -9,7 +9,8 @@ const Sidebar = ({ isOpen, onClose }) => {
       case '/journals':
         return [
           { id: 'about-journal', title: 'About the Journal', icon: '📚' },
-          { id: 'vision', title: 'Journal Overview', icon: '🎯' },
+          { id: 'vision', title: 'Vision and Mission', icon: '🎯' },
+          { id: 'aims-scope', title: 'Aims and Scope', icon: '🧭' },
           { id: 'editorial-policy', title: 'Editorial Policy', icon: '📋' },
           { id: 'reviewer-policy', title: 'Reviewer Policy', icon: '✅' },
           { id: 'open-access', title: 'Open Access Policy', icon: '🔓' },
@@ -20,7 +21,7 @@ const Sidebar = ({ isOpen, onClose }) => {
           { id: 'archives', title: 'Archives', icon: '📦' },
           { id: 'current-issue', title: 'Current Issue', icon: '📰' },
           { id: 'articles-in-press', title: 'Articles in Press', icon: '⏳' },
-          { id: 'contact-information', title: 'Contact Information', icon: '📧' }
+          { id: 'contact-information', title: 'Contact Us', icon: '📧' }
         ]
       case '/editors':
         return [
